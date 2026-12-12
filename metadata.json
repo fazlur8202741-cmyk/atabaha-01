@@ -1,0 +1,6 @@
+{
+  "name": "Atabaha Ward 2 Voter Search",
+  "description": "Offline-first local Bengali voter list search, authorized CSV/Excel/PDF import, bookmarks, and privacy-controlled record viewer for Atabaha Ward 2, Kaliakair, Gazipur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
